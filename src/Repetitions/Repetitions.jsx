@@ -14,9 +14,7 @@ const fetchRepetitions = async () => (await axios.get(url, {
 function Repetitions() {
   const [repetitions, setRepetitions] = useState([]);
   const loadRepetitions = () => {
-    fetchRepetitions().then(data => {
-      return data;
-    }).then(data => setRepetitions(data));
+    fetchRepetitions().then(data => setRepetitions(data));
   };
   useEffect(() => {
     loadRepetitions();

@@ -14,7 +14,7 @@ function RepetitionRemove({timestamp, loadRepetitions}) {
     deleteRepetition(timestamp).then(() => loadRepetitions());
   };
   return (
-    <button className="p-1 bg-red-400 w-full" onClick={performDelete}>Delete</button>
+    <button className="cursor-pointer p-1 bg-red-400 w-full" onClick={performDelete}>Delete</button>
   );
 }
 

@@ -14,9 +14,7 @@ const fetchExercises = async () => (await axios.get(url, {
 function App() {
   const [exercises, setExercises] = useState([]);
   useEffect(() => {
-    fetchExercises().then(data => {
-      return data;
-    }).then(data => setExercises(data))
+    fetchExercises().then(data => setExercises(data))
   }, []);
   return (
     <>

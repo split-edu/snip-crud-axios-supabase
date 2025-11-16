@@ -44,7 +44,7 @@ function RepetitionNew({exerciseId, loadRepetitions}) {
     <>
       {drafts && drafts.map((draft, i) =>
         <div className="col-span-3 grid grid-cols-3 gap-2" key={i}>
-          <button onClick={() => save(i)}>Save</button>
+          <button className="cursor-pointer" onClick={() => save(i)}>Save</button>
           <input onChange={updateSets(i)} className="border border-orange-600" name="sets" id="sets"
                  step={1}
                  type="number" value={draft.sets}/>
@@ -53,7 +53,7 @@ function RepetitionNew({exerciseId, loadRepetitions}) {
         </div>
       )}
       <div className="col-span-3 flex justify-center">
-        <button onClick={addDraft}>Add</button>
+        <button className="cursor-pointer" onClick={addDraft}>Add</button>
       </div>
     </>
   );
